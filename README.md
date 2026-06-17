@@ -13,10 +13,10 @@ An automated Slack bot built into Mission Control that monitors IT support chann
 
 | Client | Slack Channel |
 |--------|--------------|
-| Kerma | #help-it-kerma |
-| Next Gen Ventures | #help-it-ngv |
-| Surt | #help-it-surt |
-| Trivelta | #help-it-trivelta |
+| company a| #help-it-company-a|
+| company b| #help-it-company-b |
+| compnay c | #help-it-company-c |
+| company d | #help-it-company-d |
 
 ## How It Works
 
